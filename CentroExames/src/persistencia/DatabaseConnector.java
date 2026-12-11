@@ -14,7 +14,7 @@ public final class DatabaseConnector {
             "jdbc:mysql://localhost:3306/centro_exames"
             + "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8");
     private static final String USER = System.getenv().getOrDefault("DB_USER", "centro_user");
-    private static final String PASS = System.getenv().getOrDefault("DB_PASS", "centro123");
+    private static final String PASS = System.getenv().getOrDefault("DB_PASS", "troque-esta-senha");
 
     private DatabaseConnector() {
     }

@@ -4,9 +4,9 @@
 --
 --  Banco:   centro_exames
 --  Usuário: centro_user
---  Senha:   centro123
+--  Senha:   troque-esta-senha  (troque por uma senha forte antes de usar)
 --
---  Login de teste do sistema:  admin / admin123
+--  Login de teste do sistema:  admin / troque-esta-senha
 -- ============================================================
 
 DROP DATABASE IF EXISTS centro_exames;
@@ -14,7 +14,7 @@ CREATE DATABASE centro_exames CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE centro_exames;
 
 -- Usuário do banco usado pela aplicação (JDBC)
-CREATE USER IF NOT EXISTS 'centro_user'@'localhost' IDENTIFIED BY 'centro123';
+CREATE USER IF NOT EXISTS 'centro_user'@'localhost' IDENTIFIED BY 'troque-esta-senha';
 GRANT ALL PRIVILEGES ON centro_exames.* TO 'centro_user'@'localhost';
 FLUSH PRIVILEGES;
 
@@ -58,9 +58,9 @@ CREATE TABLE medico (
 --  Dados de teste
 -- ------------------------------------------------------------
 INSERT INTO usuario (nome, username, senha_hash, ativo) VALUES
-('Administrador do Sistema', 'admin',  SHA2('admin123', 256), 1),
-('Recepcionista Maria',      'maria',  SHA2('maria123', 256), 1),
-('Usuário Inativo (teste)',  'inativo', SHA2('inativo1', 256), 0);
+('Administrador do Sistema', 'admin',  SHA2('troque-esta-senha', 256), 1),
+('Recepcionista Maria',      'maria',  SHA2('troque-esta-senha', 256), 1),
+('Usuário Inativo (teste)',  'inativo', SHA2('troque-esta-senha', 256), 0);
 
 INSERT INTO especialidade (NomeEspecialidade, descricao) VALUES
 ('Cardiologia', 'Exames do coração: eletrocardiograma, ecocardiograma e teste ergométrico'),
@@ -71,11 +71,11 @@ INSERT INTO especialidade (NomeEspecialidade, descricao) VALUES
 ('Oftalmologia', 'Exames de vista, fundo de olho e tonometria');
 
 INSERT INTO medico (nome, email, valor_consulta, crm, cpf, especialidade_id) VALUES
-('Dr. Carlos Eduardo Almeida', 'carlos.almeida@centroexames.com', 350.00, 10234, '44771278202', 1),
-('Dra. Fernanda Lima Souza', 'fernanda.souza@centroexames.com', 420.00, 20871, '26197306948', 2),
-('Dr. Ricardo Nogueira', 'ricardo.nogueira@centroexames.com', 280.00, 31542, '52393849912', 3),
-('Dra. Juliana Prado Ramos', 'juliana.ramos@centroexames.com', 300.00, 45678, '79893557283', 4),
-('Dr. Marcelo Teixeira', 'marcelo.teixeira@centroexames.com', 500.00, 52390, '15184715606', 5),
-('Dra. Patrícia Mendes', 'patricia.mendes@centroexames.com', 260.00, 61025, '17777786890', 6),
-('Dr. André Luiz Barbosa', 'andre.barbosa@centroexames.com', 380.00, 73418, '98183655343', 1),
-('Dra. Camila Rocha Duarte', 'camila.duarte@centroexames.com', 450.00, 84763, '67539892269', 2);
+('Dr. Carlos Eduardo Almeida', 'carlos.almeida@centroexames.com', 350.00, 10234, '11111111111', 1),
+('Dra. Fernanda Lima Souza', 'fernanda.souza@centroexames.com', 420.00, 20871, '22222222222', 2),
+('Dr. Ricardo Nogueira', 'ricardo.nogueira@centroexames.com', 280.00, 31542, '33333333333', 3),
+('Dra. Juliana Prado Ramos', 'juliana.ramos@centroexames.com', 300.00, 45678, '44444444444', 4),
+('Dr. Marcelo Teixeira', 'marcelo.teixeira@centroexames.com', 500.00, 52390, '55555555555', 5),
+('Dra. Patrícia Mendes', 'patricia.mendes@centroexames.com', 260.00, 61025, '66666666666', 6),
+('Dr. André Luiz Barbosa', 'andre.barbosa@centroexames.com', 380.00, 73418, '77777777777', 1),
+('Dra. Camila Rocha Duarte', 'camila.duarte@centroexames.com', 450.00, 84763, '88888888888', 2);

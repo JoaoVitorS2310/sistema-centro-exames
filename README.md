@@ -74,7 +74,7 @@ $env:DB_PASS = "minha_senha"
 $env:DB_URL  = "jdbc:mysql://localhost:3306/centro_exames?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8"
 ```
 
-Logins de teste: `admin` / `admin123` e `maria` / `maria123`. O usuário `inativo` existe para demonstrar o bloqueio de acesso.
+Logins de teste: `admin` / `troque-esta-senha` e `maria` / `troque-esta-senha`. O usuário `inativo` existe para demonstrar o bloqueio de acesso. Troque a senha antes de usar o sistema.
 
 ### 2. Aplicação
 

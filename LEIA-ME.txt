@@ -9,17 +9,17 @@ PASSO A PASSO
 1) Banco de dados (MySQL):
    - Abra o script BANCO_DADOS/centro_exames.sql no HeidiSQL / MySQL Workbench e execute-o
      (ou: mysql -u root -p < centro_exames.sql).
-   - Banco: centro_exames | Usuario do banco: centro_user | Senha: centro123 | Porta: 3306
-   - Se quiser usar outro usuario/senha, altere as constantes em
-     src/persistencia/DatabaseConnector.java
+   - Banco: centro_exames | Usuario do banco: centro_user | Senha: troque-esta-senha | Porta: 3306
+   - Troque a senha no script SQL e defina DB_PASS (ou altere a constante em
+     src/persistencia/DatabaseConnector.java)
 
 2) Eclipse:
    - File > Import > General > Existing Projects into Workspace > selecione PROJETO/CentroExames
    - Coloque o driver JDBC na pasta lib (veja lib/LEIA-ME.txt)
    - Execute: src/principal/SistemaMedico.java  (Run As > Java Application)
 
-3) Login de teste do sistema:   usuario: admin    senha: admin123
-   (outros: maria / maria123  |  inativo / inativo1 -> usuario inativo, nao entra)
+3) Login de teste do sistema:   usuario: admin    senha: troque-esta-senha
+   (outros: maria / troque-esta-senha  |  inativo / troque-esta-senha -> usuario inativo, nao entra)
 
 PACOTES (sistema em camadas)
   principal    -> SistemaMedico (main)
